@@ -1,0 +1,32 @@
+[
+    {
+  "name": "ירון כהן",
+  "email": "liron.cohen@example.com",
+  "password": "password123",
+  "role": "user"
+},
+{
+  "name": "יואב לוי",
+  "email": "yoav.levi@example.com",
+  "password": "yoav2025!",
+  "role": "admin"
+},
+{
+  "name": "נועה פרץ",
+  "email": "noa.peretz@example.com",
+  "password": "noaPass#1",
+  "role": "user"
+},
+{
+  "name": "דניאל ברוש",
+  "email": "daniel.brosh@example.com",
+  "password": "Dan!2025",
+  "role": "moderator"
+},
+{
+  "name": "רותי אברהם",
+  "email": "ruti.abraham@example.com",
+  "password": "RutiSecure99",
+  "role": "user"
+}
+]

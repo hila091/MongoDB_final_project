@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+    <style>
+td, th {
+  text-align: right;
+}    </style>
+</head>
+<body>
+   <div class="container">
+    <h1>Wellcome to my node.js final project</h1>
+    <hr>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th >Method</th>
+                <th>Path</th>
+                <th>Info</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>GET</td>
+                <td>http://localhost:3001/toys?skip=3</td>
+                <td>תיאור: ראוט לבקשה כללית לצעצועים במערכת עם דילוגים כמספר הרשומות שהמשתמש רוצה</td>
+            </tr>
+             <tr>
+                <td>GET</td>
+                <td>http://localhost:3001/toys/search?s=בוב</td>
+                <td>תיאור: ראוט לבקשה לחיפוש מוצצר לפי השם או המידע שיש עליו</td>
+            </tr>
+             <tr>
+                <td>GET</td>
+                <td>http://localhost:3001/toys/category?category=בובות&skip=0</td>
+                <td>תיאור:ראוט לקשת צעצוע לפי סוג קטגוריה</td>
+            </tr>
+             <tr>
+                <td>GET</td>
+                <td>http://localhost:3001/toys/prices?min=50&max=100</td>
+                <td>תיאור:ראוט לבקשת מוצרים לפי טווח מחירים מינימום ומקסימום</td>
+            </tr>
+             <tr>
+                <td>GET</td>
+                <td>http://localhost:3001/toys/single/68c099a825a58ec6f5d4b37b</td>
+                <td>תיאור:ראוט שמחזיר רשומה אחת לפי האי די של הצעצוע ויחזיר רק אותה כאובייקט</td>
+            </tr>
+             <tr>
+                <td>GET</td>
+                <td>http://localhost:3001/toys/count</td>
+                <td>תיאור: ראוט שמחזיר את מספר הרשומות הנוכחי</td>
+            </tr>
+             <tr>
+                <td>Post</td>
+                <td>http://localhost:3001/toys</td>
+                <td>תיאור:ראוט להוספת צעצוע <br> 
+                    {
+                    "name": "משחק קופסה - מבוכים ודרקונים ",
+                    "info": "משחק קופסה חווייתי עם קלפים, דמויות וצעדים, מתאים לגיל 7+",
+                    "category": "משחקי קופסה",
+                    "img_url": "https://picsum.photos/213",
+                    "price": 79.5,
+                    "date_created": "2025-09-10T18:00:00Z",
+                    "user_id": "000000002"
+                    }
+                </td>
+            </tr>
+             <tr>
+                <td>Put</td>
+                <td>http://localhost:3001/toys/68c099a825a58ec6f5d4b383</td>
+                <td>תיאור:ראוט לעריכת צעצוע כך שמשתמש יוכל לערוך רק את הרשומות שהוא יצר בעבר ולא של אחרים<br> 
+                צריך להכניס ב body את העריכה שרוצים לעשות וצריך ב header להכניס טוקן מתאים.
+                כרגע זה לא יהיה תקין כי הטוקן הקודם שהשתמשתי בו פג תוקף אבל זה אמור לעבוד</td>
+            </tr>
+             <tr>
+                <td>Delete</td>
+                <td>http://localhost:3001/toys/68c099a825a58ec6f5d4b383</td>
+                <td>תיאור: ראוט למחיקת צעצועים לפי הטוקן הנכון של המשתמש הקונקרטי שהצעצוע הזה כתוב על שמו</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+</body>
+</html>
